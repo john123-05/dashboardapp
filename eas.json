@@ -13,12 +13,25 @@
     },
     "production": {
       "autoIncrement": false
+    },
+    "playstore": {
+      "distribution": "store",
+      "autoIncrement": false,
+      "android": {
+        "buildType": "app-bundle"
+      }
     }
   },
   "submit": {
     "production": {
       "ios": {
         "ascAppId": "6759672569"
+      }
+    },
+    "playstore": {
+      "android": {
+        "serviceAccountKeyPath": "./google-service-account.json",
+        "track": "internal"
       }
     }
   }

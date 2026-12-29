@@ -1,5 +1,10 @@
 {
-  "CFBundleDisplayName": "Liftpictures",
-  "NSPhotoLibraryUsageDescription": "Lets you upload logos, overlays and photos to the dashboard.",
-  "NSCameraUsageDescription": "Lets you take photos and upload them to the dashboard."
+  "ios": {
+    "CFBundleDisplayName": "Liftpictures",
+    "NSPhotoLibraryUsageDescription": "Lets you upload logos, overlays and photos to the dashboard.",
+    "NSCameraUsageDescription": "Lets you take photos and upload them to the dashboard."
+  },
+  "android": {
+    "app_name": "Liftpictures"
+  }
 }

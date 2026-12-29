@@ -1,5 +1,10 @@
 {
-  "CFBundleDisplayName": "Liftpictures",
-  "NSPhotoLibraryUsageDescription": "Pour importer des logos, overlays et photos dans le tableau de bord.",
-  "NSCameraUsageDescription": "Pour prendre des photos et les importer dans le tableau de bord."
+  "ios": {
+    "CFBundleDisplayName": "Liftpictures",
+    "NSPhotoLibraryUsageDescription": "Pour importer des logos, overlays et photos dans le tableau de bord.",
+    "NSCameraUsageDescription": "Pour prendre des photos et les importer dans le tableau de bord."
+  },
+  "android": {
+    "app_name": "Liftpictures"
+  }
 }

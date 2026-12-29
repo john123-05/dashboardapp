@@ -1,5 +1,10 @@
 {
-  "CFBundleDisplayName": "Liftpictures",
-  "NSPhotoLibraryUsageDescription": "Per caricare loghi, overlay e foto nella dashboard.",
-  "NSCameraUsageDescription": "Per scattare foto e caricarle nella dashboard."
+  "ios": {
+    "CFBundleDisplayName": "Liftpictures",
+    "NSPhotoLibraryUsageDescription": "Per caricare loghi, overlay e foto nella dashboard.",
+    "NSCameraUsageDescription": "Per scattare foto e caricarle nella dashboard."
+  },
+  "android": {
+    "app_name": "Liftpictures"
+  }
 }
